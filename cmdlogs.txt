@@ -1,0 +1,42 @@
+On branch master
+
+No commits yet
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	cmdlogs.txt
+	final exam.txt
+
+nothing added to commit but untracked files present (use "git add" to track)
+On branch master
+
+No commits yet
+
+Changes to be committed:
+  (use "git rm --cached <file>..." to unstage)
+	new file:   final exam.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	cmdlogs.txt
+
+On branch master
+Changes not staged for commit:
+  (use "git add <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   final exam.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	cmdlogs.txt
+
+no changes added to commit (use "git add" and/or "git commit -a")
+On branch master
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	modified:   final exam.txt
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	cmdlogs.txt
+
